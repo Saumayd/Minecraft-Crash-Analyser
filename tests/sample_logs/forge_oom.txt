@@ -1,0 +1,20 @@
+---- Minecraft Crash Report ----
+// You should try our sister game, Minceraft!
+
+Time: 2026-02-03 18:44:02
+Description: Exception in server tick loop
+
+java.lang.OutOfMemoryError: Java heap space
+	at net.minecraft.world.level.chunk.LevelChunk.<init>(LevelChunk.java:112)
+	at net.minecraftforge.common.world.ChunkGeneratorTypeAccess.generate(ChunkGeneratorTypeAccess.java:44)
+
+-- System Details --
+Minecraft Version: 1.19.2
+Java Version: 17.0.7
+Forge: net.minecraftforge:47.2.0
+
+-- Mod List --
+	| State | ID | Name | Version
+	| LCE | createmod | Create | 0.5.1
+	| LCE | biomesoplenty | Biomes O' Plenty | 18.0.0
+	| LCE | jei | Just Enough Items | 11.5.0

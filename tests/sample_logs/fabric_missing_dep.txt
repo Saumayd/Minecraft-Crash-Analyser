@@ -1,0 +1,21 @@
+---- Minecraft Crash Report ----
+// Ouch. That hurt :(
+
+Time: 2026-01-15 10:22:11
+Description: Loading crash
+
+net.fabricmc.loader.impl.FormattedException: Mod resolution failed
+	at net.fabricmc.loader.impl.discovery.ModResolver.resolve(ModResolver.java:200)
+Caused by: net.fabricmc.loader.impl.discovery.ModSolvingError:
+	Mod 'sodium-extra' requires {sodium @ [>=0.5.0]}, but it is missing
+	Mod 'sodium-extra' version 0.5.5 requires sodium, which is missing!
+
+-- System Details --
+Minecraft Version: 1.20.1
+Java Version: 17.0.9, Oracle Corporation
+Fabric Loader: 0.15.6
+
+Fabric Mods:
+	sodium-extra: Sodium Extra 0.5.5
+	lithium: Lithium 0.11.2
+	fabric-api: Fabric API 0.91.0+1.20.1

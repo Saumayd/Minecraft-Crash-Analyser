@@ -1,0 +1,17 @@
+---- Minecraft Crash Report ----
+
+Time: 2026-03-11 09:12:44
+Description: Ticking entity
+
+java.lang.NoSuchMethodError: 'void net.fabricmc.fabric.api.event.player.UseBlockCallback.register(net.fabricmc.fabric.api.event.player.UseBlockCallback)'
+	at com.example.mymod.MyModClient.onInitializeClient(MyModClient.java:28)
+	at net.fabricmc.loader.impl.FabricLoaderImpl.invokeEntrypoints(FabricLoaderImpl.java:400)
+
+-- System Details --
+Minecraft Version: 1.20.4
+Java Version: 21.0.1
+Fabric Loader: 0.15.7
+
+Fabric Mods:
+	mymod: My Cool Mod 3.1.0
+	fabric-api: Fabric API 0.87.0+1.20.1
