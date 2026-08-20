@@ -12,7 +12,7 @@ import sys
 import argparse
 import json
 
-from mc_crash_analyzer import analyze, format_report
+from .analyzer import analyze, format_report
 
 
 def main():

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mc-crash-analyzer"
+version = "0.1.0"
+description = "Minecraft Crash Log Analyzer - analyzes crash reports and suggests fixes"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+readme = "README.md"
+keywords = ["minecraft", "crash", "analyzer", "modded"]
+authors = [
+    {name = "Saumay"},
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+[project.scripts]
+mc-crash-analyzer = "mc_crash_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mc_crash_analyzer*"]
